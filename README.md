@@ -21,11 +21,11 @@ Proyek ini mengkaji **SDG 7 (Energi Bersih dan Terjangkau)**, khususnya target 7
 
 | No | Nama | NIM | Bagian Pekerjaan | Akun GitHub |
 |----|------|-----|------------------|-------------|
-| 1 | [Winny Anindita Natasya] | [K1D025045] | [ISI: mis. penentuan topik SDGs, pengumpulan dan validasi data BPS] | [ISI] |
-| 2 | [Ghaitsa Kamillia A] | [K1D025046] | [ISI: mis. pengolahan data dan visualisasi 1-2] | [ISI] |
-| 3 | [Zaneta Widhie Maheswari] | [K1D025061] | [ISI: mis. visualisasi 3-4 dan analisis statistik] | [ISI] |
-| 4 | [Inas Nidaurrahma] | [K1D025080] | [ISI: mis. interpretasi, data storytelling, desain poster] | [ISI] |
-| 5 | [Ayu Dwi Maryanti] | [K1D025085] | [ISI: mis. laporan, dokumentasi, slide presentasi] | [ISI] |
+| 1 | Winny Anindita Natasya | K1D025045 | [ISI: mis. penentuan topik SDGs, pengumpulan dan validasi data BPS] | [ISI] |
+| 2 | Ghaitsa Kamillia A | K1D025046 | [ISI: mis. pengolahan data dan visualisasi 1-2] | [ISI] |
+| 3 | Zaneta Widhie Maheswari | K1D025061 | [ISI: mis. visualisasi 3-4 dan analisis statistik] | [ISI] |
+| 4 | Inas Nidaurrahma | K1D025080 | [ISI: mis. interpretasi, data storytelling, desain poster] | [ISI] |
+| 5 | Ayu Dwi Maryanti | K1D025085 | [ISI: mis. laporan, dokumentasi, slide presentasi] | [ISI] |
 
 Bukti kontribusi masing-masing anggota dapat ditelusuri melalui riwayat commit repositori ini dan dirinci pada Lampiran 3 laporan.
 
