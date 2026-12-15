@@ -8,10 +8,10 @@ Proyek mata kuliah **Visualisasi Data dan Informasi** [Universitas Jenderal Soed
 Proyek ini mengkaji **SDG 7 (Energi Bersih dan Terjangkau)**, khususnya target 7.1 tentang akses universal terhadap energi modern, dengan melihat dua sisi: **pasokan** (kapasitas terpasang pembangkit listrik) dan **akses** (persentase rumah tangga berlistrik) pada **38 provinsi di Indonesia tahun 2024**. Pengolahan data, analisis statistik, dan visualisasi dikerjakan dengan **R**.
 
 **Rumusan masalah:**
-1. Bagaimana sebaran kapasitas terpasang pembangkit listrik antarprovinsi?
-2. Bagaimana sebaran spasial kategori akses listrik rumah tangga antarprovinsi?
-3. Bagaimana hubungan antara kapasitas pembangkit dan akses listrik rumah tangga?
-4. Apakah akses listrik rumah tangga berbeda antarwilayah?
+1. Bagaimana sebaran kapasitas terpasang pembangkit listrik antarprovinsi di Indonesia pada tahun 2024?
+2. Bagaimana pola persebaran spasial kategori akses listrik rumah tangga antarprovinsi di Indonesia pada tahun 2024?
+3. Bagaimana hubungan antara kapasitas terpasang pembangkit listrik dan persentase akses listrik rumah tangga di Indonesia pada tahun 2024?
+4. Bagaimana perbedaan distribusi persentase akses listrik rumah tangga antar enam kelompok wilayah di Indonesia pada tahun 2024?
 
 **Visualisasi (4):** bar chart kapasitas, peta choropleth kategorik akses listrik, scatter plot disertai korelasi Spearman, dan boxplot akses listrik per wilayah.
 
