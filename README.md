@@ -21,11 +21,11 @@ Proyek ini mengkaji **SDG 7 (Energi Bersih dan Terjangkau)**, khususnya target 7
 
 | No | Nama | NIM | Bagian Pekerjaan | Akun GitHub |
 |----|------|-----|------------------|-------------|
-| 1 | Winny Anindita Natasya | K1D025045 | [ISI: mis. penentuan topik SDGs, pengumpulan dan validasi data BPS] | [ISI] |
-| 2 | Ghaitsa Kamillia A | K1D025046 | [ISI: mis. pengolahan data dan visualisasi 1-2] | [ISI] |
-| 3 | Zaneta Widhie Maheswari | K1D025061 | [ISI: mis. visualisasi 3-4 dan analisis statistik] | [ISI] |
-| 4 | Inas Nidaurrahma | K1D025080 | [ISI: mis. interpretasi, data storytelling, desain poster] | [ISI] |
-| 5 | Ayu Dwi Maryanti | K1D025085 | [ISI: mis. laporan, dokumentasi, slide presentasi] | [ISI] |
+| 1 | Winny Anindita Natasya | K1D025045 | Pengolahan dan validasi data menggunakan R, statistik deskriptif, serta penerapan analisis statistik (uji normalitas Shapiro-Wilk, korelasi Spearman, Kruskal-Wallis, dan uji lanjut Wilcoxon-Holm) | winnyanindita |
+| 2 | Ghaitsa Kamillia A | K1D025046 | Penyusunan laporan (BAB I-V, daftar pustaka, dan lampiran), interpretasi hasil visualisasi dan analisis statistik, data storytelling, serta dokumentasi penggunaan AI | ghaitsssaaa |
+| 3 | Zaneta Widhie Maheswari | K1D025061 | Desain poster infografis A3 (PDF): tata letak, identitas UNSOED/FMIPA/Statistika, penempatan 4 visualisasi dan hasil analisis, serta pengemasan alur data storytelling | Maheswari1510 |
+| 4 | Inas Nidaurrahma | K1D025080 | Pengumpulan data BPS, penyusunan slide presentasi (maksimal 15 slide): latar belakang dan tujuan SDG 7, sumber data, metode visualisasi dan analisis, hasil, interpretasi, temuan utama, dan kesimpulan | inasnidaurrahma |
+| 5 | Ayu Dwi Maryanti | K1D025085 | Pembuatan 4 visualisasi menggunakan R (bar chart, scatter plot, boxplot, dan peta choropleth kategorik) serta pengolahan data spasial (batas wilayah GADM dan penggabungan dengan data BPS) | maryantiayudwi-creator |
 
 Bukti kontribusi masing-masing anggota dapat ditelusuri melalui riwayat commit repositori ini dan dirinci pada Lampiran 3 laporan.
 
