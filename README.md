@@ -35,13 +35,13 @@ Bukti kontribusi masing-masing anggota dapat ditelusuri melalui riwayat commit r
 |---|---|---|
 | **Nama tabel** | Kapasitas Terpasang Pembangkit Listrik Menurut Provinsi, 2024 | Persentase Rumah Tangga menurut Provinsi dan Sumber Penerangan Utama dari Listrik, 2024 |
 | **Sumber** | Badan Pusat Statistik (BPS) | Badan Pusat Statistik (BPS) |
-| **Tautan** | [ISI: URL tabel BPS] | [ISI: URL tabel BPS] |
+| **Tautan** | https://www.bps.go.id/id/statistics-table/2/ODY5IzI%3D/kapasitas-terpasang-pembangkit-listrik-menurut-provinsi-mega-watt.html | https://www.bps.go.id/id/statistics-table/2/NzcyIzI%3D/percentage-of-household-population-by-province-and-lighting-source-of-own-electricity-company.html |
 | **Satuan** | Megawatt (MW) | Persen (%) |
 | **Periode dan cakupan** | 2024, 38 provinsi | 2024, 38 provinsi |
 
 **Data tambahan (hanya untuk peta):** batas wilayah kabupaten/kota dari [GADM](https://gadm.org) versi 4.1, diunduh otomatis lewat paket `geodata`. Karena GADM 4.1 belum memuat pemekaran Papua, empat provinsi baru (Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya) dibentuk dengan mengelompokkan kabupaten induknya.
 
-**Pengelompokan wilayah (kolom `wilayah`):** mengikuti pengelompokan pulau BPS pada publikasi *Sensus Penduduk 2010* (Tabel 1-6): Sumatera, Jawa, Bali dan Nusa Tenggara, Kalimantan, Sulawesi, serta Maluku dan Papua. Provinsi yang belum ada pada 2010 ditempatkan mengikuti provinsi induknya. Rujukan: [ISI: judul resmi, tahun, dan URL dokumen BPS SP2010].
+**Pengelompokan wilayah (kolom `wilayah`):** mengikuti pengelompokan pulau BPS pada publikasi *Sensus Penduduk 2010* (Tabel 1-6): Sumatera, Jawa, Bali dan Nusa Tenggara, Kalimantan, Sulawesi, serta Maluku dan Papua. Provinsi yang belum ada pada 2010 ditempatkan mengikuti provinsi induknya. Rujukan: https://www.neliti.com/publications/49853/indonesia-population-distribution-publication-population-census-2010.
 
 ### Variabel
 
@@ -77,28 +77,6 @@ Unit pengamatan adalah provinsi (data cross-sectional, 38 observasi). Batas kate
     └── slide_presentasi.pdf            # slide presentasi
 ```
 
-## Cara Menjalankan Kode R
-
-1. Kloning repositori:
-   ```bash
-   git clone [ISI: URL repositori]
-   cd [ISI: nama folder repositori]
-   ```
-2. Pastikan file `kapasitas_pembangkit_2024.xlsx` dan `akses_listrik_2024.xlsx` ada di folder `data/`.
-3. **Buka RStudio dari folder proyek** (File > New Project > Existing Directory, atau `setwd()` ke folder proyek). Kode memakai *path relatif*, sehingga working directory harus berada di folder utama repositori.
-4. Pasang paket yang dibutuhkan (sekali saja):
-   ```r
-   install.packages(c("tidyverse", "readxl", "sf", "geodata", "patchwork"))
-   ```
-5. Jalankan `analisis_listrik_revisi.R` secara berurutan dari atas (Source, atau jalankan per bagian).
-
-**Catatan:**
-- Membutuhkan **R 4.1 atau lebih baru** (memakai operator pipa `|>`).
-- Bagian peta mengunduh data GADM saat pertama kali dijalankan, sehingga **membutuhkan koneksi internet** dan beberapa saat. Berkas hasil unduhan disimpan di `data/`.
-- Pesan peringatan `st_union assumes that they are planar` pada bagian peta adalah peringatan, bukan galat, dan tidak memengaruhi hasil pada tingkat provinsi.
-- Kode dilengkapi pemeriksaan otomatis (`stopifnot`): berhenti dengan pesan galat bila jumlah provinsi bukan 38, ada data hilang atau duplikat, jumlah kapasitas provinsi tidak sama dengan angka nasional BPS, atau ada nama provinsi yang gagal dicocokkan dengan peta.
-
-**Paket utama:** tidyverse (dplyr, ggplot2, forcats, dan lain-lain), readxl, sf, geodata, patchwork.
 
 ## Ringkasan Metodologi
 
@@ -137,13 +115,3 @@ Unit pengamatan adalah provinsi (data cross-sectional, 38 observasi). Batas kate
 - Antarprovinsi tidak sepenuhnya independen (jaringan listrik, kedekatan wilayah).
 - Batas peta provinsi baru di Papua dibentuk dari kabupaten pada GADM 4.1, bukan dari peta resmi 38 provinsi.
 
-## Penggunaan AI
-
-[ISI: pilih salah satu]
-- *Jika AI digunakan:* Penggunaan AI didokumentasikan pada **Lampiran 2** laporan (aplikasi, tujuan, prompt, tautan percakapan, bentuk modifikasi, dan halaman penerapan). Seluruh kode, visualisasi, hasil analisis, dan interpretasi telah diperiksa dan dipahami oleh anggota kelompok.
-- *Jika AI tidak digunakan:* Proyek ini dikerjakan tanpa bantuan AI.
-
-## Catatan
-
-- Seluruh data berasal dari sumber publik (BPS dan GADM) untuk keperluan akademik.
-- Tautan repositori ini dicantumkan pada Lampiran 1 laporan.
